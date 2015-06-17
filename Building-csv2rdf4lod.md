@@ -17,11 +17,13 @@ src
 
 ```
 bash-3.2$ gradle compileJava
-:compileJava UP-TO-DATE
+:compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
 
 BUILD SUCCESSFUL
 
-Total time: 2.342 secs
+Total time: 5.542 secs
 ```
 
 * `gradle jar`
