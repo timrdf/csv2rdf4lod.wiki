@@ -1,4 +1,17 @@
 * git clone https://github.com/timrdf/csv2rdf4lod.git
+
+```
+bash-3.2$ cd csv2rdf4lod && ls
+
+LICENSE
+README.md
+bin
+build
+build.gradle
+lib
+src
+```
+
 * Install [Gradle](https://docs.gradle.org/current/userguide/installation.html)
 * `gradle compileJava`
 
