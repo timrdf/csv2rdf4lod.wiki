@@ -1,1 +1,1 @@
-[Building csv2rdf4lod]
+The Java-based [csv2rdf4lod project](csv2rdf4lod-automation) provides the source code of the jar used in the bash-based [csv2rdf4lod-automation](https://github.com/timrdf/csv2rdf4lod-automation/wiki).
